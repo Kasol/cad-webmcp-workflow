@@ -1,0 +1,4 @@
+interface:
+  display_name: "CAD WebMCP 自然语言建模"
+  short_description: "通过 Site tools 完成 CAD 建模，支持环境接入、故障恢复与分阶段展示"
+  default_prompt: "使用 $cad-webmcp-workflow，通过当前 Agent 的 Site tools 完成已授权的 CAD 任务；分阶段时先确认节奏，超时先区分只读重试与写入状态查询。"

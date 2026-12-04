@@ -1,0 +1,14 @@
+{
+  "name": "cad-webmcp-workflow",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Agent-neutral CAD Site tools skill with environment access, bounded recovery and staged modeling",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/session.test.mjs",
+    "validate": "node scripts/validate-skill.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

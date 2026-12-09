@@ -7,7 +7,7 @@
 | 顺序 | CAD 页面 | 统一客户端包 |
 | --- | --- | --- |
 | 1 | https://192.168.5.127/documents | http://192.168.5.127/__cad_setup/cad-lan-client-setup.zip |
-| 2 | https://192.168.8.78/documents | http://192.168.8.78/__cad_setup/cad-lan-client-setup.zip |
+| 2 | https://192.168.8.170/documents | http://192.168.8.170/__cad_setup/cad-lan-client-setup.zip |
 
 两个入口连接同一个 CAD 服务，两个下载地址提供同一个 ZIP、同一张根证书。Agent 自行判断可达性，不要求用户辨认 Wi-Fi/网线网段。
 
